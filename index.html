@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home || U learn.com</title>
+        <link rel="stylesheet" href="CSS/Main.css">
+        <link rel="stylesheet" href="CSS/devblock.css">
+        <script src="Js/Index.jsx" id="script"></script>
+        <script>
+            window.onload = init;
+            function init() {
+                var container = document.getElementById('saying');
+                let $statements = ["Let's get Learning", "Learn Effectively"];
+                var index = Math.floor(Math.random() * $statements.length);
+                var $fnl = $statements[index];
+                container.innerHTML = $fnl
+            }
+        </script>
+        <link rel="icon" href="IMAGES/favicno.png">
+        <style>
+            .button {
+                width: max-content;
+                padding-right: 15px;
+                padding-bottom: 7px;
+                padding-left: 19px;
+                padding-top: 7px;
+                border-radius: 0px;
+                background: none;
+                color: white;
+            }
+
+            button.thisPage {
+                background: #78ff0000;
+                border-bottom-color: #ffffff;
+                text-decoration-color: #002d4e;
+                border-style: solid;
+                border-top: hidden;
+                border-right: hidden;
+                border-left: hidden;
+                border-radius: 0px;
+                border-width: thick;
+                color: #ffffff;
+            }
+
+            .other:hover {
+                background: #78ff0000;
+                border-bottom: hidden;
+                text-decoration-color: #002d4e;
+                border-style: solid;
+                border-top: hidden;
+                border-right: hidden;
+                border-left: hidden;
+                border-radius: 0px;
+                border-width: thick;
+                color: #ffffff;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="devblock">
+            <img src="IMAGES/logo.png" id = "toplogo">
+                <b style="margin-top: 100px">Device Width Not Supported</b>
+                <p >This website is designed for learning on laptops and desktop computers.
+            Please access it using a larger screen or maximise the tab in which it is open.
+        </p>
+                <div id="rights" style="text-align: center; margin-top: 200px">
+                    ©2026 SSEMMANDA ISAAC <br>All rights Reserved
+        
+                </div>
+        </div>
+        <div id="content">
+            <div id="overlay"></div>
+            <div id="spur">
+                <div id="top">
+                    <div id="logo">
+                        <img src="IMAGES/logo1.png" alt="Our Logo">
+                    </div>
+                    <div id="navigation">
+                        <a href="#">
+                            <button class="thisPage fresh button" title="Home">Home
+                        </button>
+                        </a>
+                        <a href="HTML/Topics.html">
+                            <button class="other fresh button" title="Topics">Topics
+                        </button>
+                        </a>
+                        <a href="HTML/Quizes.html">
+                            <button class="other fresh button" title="Quizes">Quizes
+                        </button>
+                        </a>
+                        <a href="HTML/Help and Support.html">
+                            <button class="other fresh button" title="Help and Support">Help and Support
+                        </button>
+                        </a>
+                    </div>
+                </div>
+                <div id="main">
+                    <h1 id="saying"></h1>
+                    <p id="details">Welcome to U learn.com, a place where you can freely and effectively learn simple things
+                    related to solving problems people face in their day to day lives.
+                    We hope you enjoy and ceertainly benefit from your visit.
+                    Thank you for visiting.
+                </p>
+                    <a href="HTML/Topics.html">
+                        <button class="start" title="Get Started">Get Started</button>
+                    </a>
+                </div>
+                <div id="bottom">
+                    <a href="mailto: ssemmandaisaac73@gmail.com">
+                        <button class="button feed" title="Send Feedback">Send FeedBack
+                    </button>
+                    </a>
+                    <a href="HTML/Topics.html">
+                        <button class="other fresh button" title="Topics">Topics
+                    </button>
+                    </a>
+                    <a href="HTML/Quizes.html">
+                        <button class="other fresh button" title="Quizes">Quizes
+                    </button>
+                    </a>
+                    <a href="HTML/Help and Support.html">
+                        <button class="other fresh button" title="Help and Support">Help and Support
+                    </button>
+                    </a>
+                </div>
+                <div id="copyright">
+                    ©2026 SSEMMANDA ISAAC <br>All rights Reserved
+
+
+            
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
