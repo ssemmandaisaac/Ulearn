@@ -1,5 +1,5 @@
 /*for phones and narrow windows*/
-@media screen and  (max-width: 1342px) {
+@media screen and  (max-width: 768px) {
   #content {
     display: none;
   }
