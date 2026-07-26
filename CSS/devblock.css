@@ -40,7 +40,7 @@ p {
   }
 }
 /*for emulated devices*/
-@media (max-width: 1342px), (pointer: coarse) {
+@media (max-width: 1342px) {
   #content {
     display: none;
   }
